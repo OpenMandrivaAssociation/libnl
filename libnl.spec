@@ -6,10 +6,10 @@
 Summary:	Library for applications dealing with netlink sockets
 Name:		libnl
 Version:	1.1.4
-Release:	2
+Release:	3
 License:	GPLv2
 Group:		System/X11
-Url:		https://people.suug.ch/~tgr/libnl/
+Url:		https://www.infradead.org/~tgr/libnl/
 Source0:	https://www.infradead.org/~tgr/libnl/files/libnl-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
